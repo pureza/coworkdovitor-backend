@@ -1,0 +1,6 @@
+# Hold back freshly-published versions (supply-chain safety) — 7 days, in minutes.
+minimumReleaseAge: 10080
+
+# Allow only these deps to run install/build scripts (pnpm blocks the rest by default).
+allowBuilds:
+  esbuild: true

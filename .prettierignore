@@ -1,0 +1,6 @@
+dist
+coverage
+pnpm-lock.yaml
+
+# Markdown is authored by hand (docs, project rules) — keep Prettier out of it.
+**/*.md
